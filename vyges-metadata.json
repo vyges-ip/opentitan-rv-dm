@@ -192,6 +192,11 @@
       "fileset": "rtl"
     },
     {
+      "name": "opentitan-pulp-riscv-dbg",
+      "type": "ip",
+      "fileset": "pulp-platform:riscv-dbg:0.1"
+    },
+    {
       "name": "opentitan-tlul",
       "type": "ip",
       "fileset": "lowrisc:tlul:adapter_host"
@@ -279,6 +284,7 @@
         "lowrisc:prim:clock_mux2",
         "lowrisc:prim:mubi",
         "lowrisc:tlul:adapter_host",
+        "pulp-platform:riscv-dbg:0.1",
         "lowrisc:virtual_constants:top_racl_pkg"
       ]
     }
